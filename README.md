@@ -140,7 +140,7 @@ This is my public repository to store links, resources, and information about Go
 
 ### Serialization
 - [encoding/json](https://pkg.go.dev/encoding/json) - Standard JSON
-- [protobuf](https://github.com/golang/protobuf) - Protocol Buffers
+- [protobuf](https://google.golang.org/protobuf) - Protocol Buffers
 - [msgpack](https://github.com/vmihailenco/msgpack) - MessagePack
 
 ### HTTP Clients
@@ -306,9 +306,9 @@ This is my public repository to store links, resources, and information about Go
 - [Go Developer Network](https://www.go-lang.dev/)
 
 ### YouTube Channels
-- [JustForFunc](https://www.youtube.com/@justforfunc)
-- [Ardan Labs](https://www.youtube.com/@ardanlabs)
-- [GopherCon](https://www.youtube.com/@GopherAcademy)
+- [Ardan Labs](https://www.youtube.com/@ardanlabs) - Training and education
+- [GopherCon](https://www.youtube.com/@GopherAcademy) - Conference talks
+- [JustForFunc](https://www.youtube.com/@justforfunc) - Archive of Go programming content (inactive since 2019)
 
 ---
 
