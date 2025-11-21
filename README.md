@@ -86,8 +86,8 @@ This is my public repository to store links, resources, and information about Go
 - Structured logging best practices
 
 ### Error Handling & Recovery
-- Error wrapping with `fmt.Errorf` and `%w`
-- [pkg/errors](https://github.com/pkg/errors) - Error handling primitives
+- Error wrapping with `fmt.Errorf` and `%w` (Go 1.13+)
+- [errors package](https://pkg.go.dev/errors) - Standard library error handling
 - Panic recovery in production
 - Custom error types
 
@@ -158,7 +158,7 @@ This is my public repository to store links, resources, and information about Go
 
 ### Testing Libraries
 - [testify](https://github.com/stretchr/testify) - Testing toolkit
-- [gomock](https://github.com/golang/mock) - Mocking framework
+- [gomock](https://go.uber.org/mock) - Mocking framework
 - [ginkgo](https://github.com/onsi/ginkgo) - BDD testing framework
 - [httptest](https://pkg.go.dev/net/http/httptest) - HTTP testing utilities
 
@@ -306,9 +306,9 @@ This is my public repository to store links, resources, and information about Go
 - [Go Developer Network](https://www.go-lang.dev/)
 
 ### YouTube Channels
-- [JustForFunc](https://www.youtube.com/c/JustForFunc)
-- [Ardan Labs](https://www.youtube.com/c/ardanlabs)
-- [GopherCon](https://www.youtube.com/c/GopherAcademy)
+- [JustForFunc](https://www.youtube.com/@justforfunc)
+- [Ardan Labs](https://www.youtube.com/@ardanlabs)
+- [GopherCon](https://www.youtube.com/@GopherAcademy)
 
 ---
 
